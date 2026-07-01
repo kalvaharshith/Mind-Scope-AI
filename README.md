@@ -147,7 +147,7 @@ System->>User: Classification Result
 ### Why DeBERTa-v3?
 
 | Feature | Advantage |
-|----------|----------|
+|---------|---------|
 | Disentangled Attention | Better Context Understanding |
 | Relative Position Encoding | Improved Semantic Capture |
 | Deep Transformer Layers | Stronger Language Understanding |
